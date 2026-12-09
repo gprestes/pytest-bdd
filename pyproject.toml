@@ -1,7 +1,7 @@
 [project]
 name = "bdd-pytest"
 version = "0.0.1"
-requires-python = "==3.15.2"
+requires-python = "==3.15.3"
 dependencies = [
     "pytest==9.2.0",
     "pytest-bdd==9.0.1",
